@@ -97,7 +97,6 @@ private struct Scanner: UIViewControllerRepresentable {
 
 struct Home: View {
     @ObservedObject private var core = Core.shared
-    @State private var remote = false
     @State private var picking = false
     @State private var photos: [PhotosPickerItem] = []
     @State private var look: URL?
@@ -118,8 +117,8 @@ struct Home: View {
                     }
                 }
                 Section {
-                    row("See and control the PC", "display") { remote = true }
-                    NavigationLink { Folder(path: "") } label: { Label("Files on the PC", systemImage: "folder") }
+                    row("See and control the PC", "display") { core.remote = true }
+                    row("Files on the PC", "folder") { core.browsing = true }
                 }
                 .disabled(!core.connected)
                 Section("Send to the PC") {
@@ -157,8 +156,9 @@ struct Home: View {
             .navigationTitle("Orbit")
             .toolbar { NavigationLink { Options() } label: { Label("Settings", systemImage: "gearshape") } }
             .quickLookPreview($look)
+            .navigationDestination(isPresented: $core.browsing) { Folder(path: "") }
         }
-        .fullScreenCover(isPresented: $remote) { RemoteScreen().tint(Look.hot) }
+        .fullScreenCover(isPresented: $core.remote) { RemoteScreen().tint(Look.hot) }
         .fileImporter(isPresented: $picking, allowedContentTypes: [.item], allowsMultipleSelection: true) { r in if let f = try? r.get() { core.send(files: f) } }
         .onChange(of: photos) { _, p in
             guard !p.isEmpty else { return }

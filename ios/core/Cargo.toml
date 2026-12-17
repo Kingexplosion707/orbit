@@ -16,3 +16,5 @@ orbit-link = { path = "../../link" }
 rcgen = { version = "0.13", default-features = false, features = ["ring"] }
 tokio = { version = "1", features = ["rt", "net", "sync", "time", "macros"] }
 tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+tokio-tungstenite = { version = "0.26", default-features = false, features = ["handshake"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink"] }

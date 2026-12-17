@@ -23,6 +23,9 @@ final class Core: ObservableObject {
     @Published private(set) var received: [URL] = []
     @Published var folder: (path: String, items: [Item])?
     @Published var notice: String?
+    /// Screens other parts of iOS can open, with orbit://remote and orbit://files.
+    @Published var remote = false
+    @Published var browsing = false
 
     @AppStorage("stay") var stay = true
     @AppStorage("savePhotos") var savePhotos = true

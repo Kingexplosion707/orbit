@@ -33,10 +33,41 @@ jobs:
             for x in "$app"/PlugIns/*.appex "$app"; do codesign -f -s - --entitlements Orbit.entitlements "$x"; done
             mkdir Payload && cp -R "$app" Payload/ && zip -qry ../Orbit.ipa Payload
           } 2>&1 | tee build.log
+      - name: Try it in a simulator
+        run: |
+          {
+            rustup target add aarch64-apple-ios-sim
+            IPHONEOS_DEPLOYMENT_TARGET=17.0 cargo build --release -p orbit-ios --target aarch64-apple-ios-sim
+            cargo build -p orbit-ios --example fakepc
+            cp target/aarch64-apple-ios-sim/release/liborbit_ios.a ios/lib/
+            cd ios
+            xcodebuild -quiet -project Orbit.xcodeproj -scheme Orbit -configuration Debug -sdk iphonesimulator \
+              -destination 'generic/platform=iOS Simulator' -derivedDataPath simbuild CODE_SIGNING_ALLOWED=NO build
+            cd ..
+            mkdir -p shots/in
+            id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if 'iPhone' in x['name']][-1])")
+            xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" >/dev/null
+            app=ios/simbuild/Build/Products/Debug-iphonesimulator/Orbit.app
+            xcrun simctl install "$id" "$app"
+            for p in contacts photos camera; do xcrun simctl privacy "$id" grant $p ca.orbit.link || true; done
+            shot() { sleep "$2"; xcrun simctl io "$id" screenshot "shots/$1.png" 2>/dev/null; }
+            xcrun simctl launch "$id" ca.orbit.link; shot 1-pair 12
+            xcrun simctl io "$id" screenshot shots/desk.jpg --type=jpeg 2>/dev/null
+            target/debug/examples/fakepc shots shots/desk.jpg > shots/pc.txt 2>&1 &
+            sleep 2
+            xcrun simctl openurl "$id" "$(cat shots/url)"; shot 2-home 14
+            xcrun simctl openurl "$id" orbit://remote; shot 3-remote 8
+            xcrun simctl terminate "$id" ca.orbit.link; xcrun simctl launch "$id" ca.orbit.link; sleep 5
+            xcrun simctl openurl "$id" orbit://files; shot 4-files 6
+            xcrun simctl spawn "$id" log show --last 4m --style compact --predicate 'process == "Orbit" AND messageType >= 16' 2>/dev/null | tail -60 > shots/log.txt
+            ls "$HOME/Library/Logs/DiagnosticReports" | grep -i orbit
+          } > sim.log 2>&1 || true
+          tail -c 20000 sim.log
       - name: Put the result on the build branch
         if: always()
         run: |
           mkdir out && grep -vE '^\s+(cd|export|builtin-)' build.log | tail -n 4000 > out/build.log
-          cp Orbit.ipa out/ 2>/dev/null || true
+          cp Orbit.ipa sim.log out/ 2>/dev/null || true
+          mkdir out/shots && cp shots/*.png shots/*.txt out/shots/ 2>/dev/null || true
           cd out && git init -q -b build && git add . && git -c user.name=ci -c user.email=ci@localhost commit -qm "Build of $GITHUB_SHA"
           git push -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" build

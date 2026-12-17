@@ -75,7 +75,7 @@ final class Phone {
 
     func open(_ u: URL) {
         if u.scheme == "orbit" {
-            if u.host == "camera" { Camera.shared.start(front: u.query?.contains("front=true") ?? false) } else if !Core.shared.pair(u) { Core.shared.notice = "That isn't a current Orbit code" }
+            if u.host == "camera" { Camera.shared.start(front: u.query?.contains("front=true") ?? false) } else if u.host == "remote" { Core.shared.remote = Store.paired } else if u.host == "files" { Core.shared.browsing = Store.paired } else if !Core.shared.pair(u) { Core.shared.notice = "That isn't a current Orbit code" }
         } else {
             UIApplication.shared.open(u)
         }
