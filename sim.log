@@ -1,0 +1,337 @@
+info: downloading component rust-std
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded serde_core v1.0.230
+  Downloaded subtle v2.6.1
+  Downloaded tokio-macros v2.7.2
+  Downloaded untrusted v0.9.0
+  Downloaded cfg-if v1.0.5
+  Downloaded itoa v1.0.19
+  Downloaded shlex v2.0.1
+  Downloaded tokio-rustls v0.26.6
+  Downloaded zmij v1.0.23
+  Downloaded zeroize v1.9.2
+  Downloaded quote v1.0.47
+  Downloaded once_cell v1.21.4
+  Downloaded getrandom v0.2.17
+  Downloaded rustls-pki-types v1.16.0
+  Downloaded proc-macro2 v1.0.107
+  Downloaded unicode-ident v1.0.27
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded pin-project-lite v0.2.19
+  Downloaded rustls-webpki v0.103.17
+  Downloaded serde_derive v1.0.230
+  Downloaded bytes v1.12.2
+  Downloaded serde v1.0.230
+  Downloaded memchr v2.8.4
+  Downloaded socket2 v0.6.7
+  Downloaded mio v1.2.6
+  Downloaded cc v1.14.0
+  Downloaded serde_json v1.0.157
+  Downloaded syn v3.0.10
+  Downloaded rustls v0.23.49
+  Downloaded libc v0.2.191
+  Downloaded tokio v1.54.2
+  Downloaded ring v0.17.14
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cc v1.14.0
+   Compiling cfg-if v1.0.5
+   Compiling syn v3.0.10
+   Compiling getrandom v0.2.17
+   Compiling serde_core v1.0.230
+   Compiling untrusted v0.9.0
+   Compiling zeroize v1.9.2
+   Compiling ring v0.17.14
+   Compiling rustls-pki-types v1.16.0
+   Compiling rustls v0.23.49
+   Compiling zmij v1.0.23
+   Compiling tokio-macros v2.7.2
+   Compiling socket2 v0.6.7
+   Compiling mio v1.2.6
+   Compiling once_cell v1.21.4
+   Compiling pin-project-lite v0.2.19
+   Compiling bytes v1.12.2
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling subtle v2.6.1
+   Compiling tokio v1.54.2
+   Compiling serde_derive v1.0.230
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling rustls-webpki v0.103.17
+   Compiling tokio-rustls v0.26.6
+   Compiling orbit-link v0.1.0 (/Users/runner/work/orbit/orbit/link)
+   Compiling orbit-phone v0.1.0 (/Users/runner/work/orbit/orbit/phone)
+   Compiling orbit-ios v0.1.0 (/Users/runner/work/orbit/orbit/ios/core)
+    Finished `release` profile [optimized] target(s) in 35.82s
+ Downloading crates ...
+  Downloaded getrandom v0.3.4
+  Downloaded block-buffer v0.10.4
+  Downloaded rand_core v0.9.5
+  Downloaded crypto-common v0.1.7
+  Downloaded futures-task v0.3.34
+  Downloaded generic-array v0.14.7
+  Downloaded digest v0.10.7
+  Downloaded futures-core v0.3.34
+  Downloaded num-conv v0.2.2
+  Downloaded powerfmt v0.2.1
+  Downloaded futures-sink v0.3.34
+  Downloaded cpufeatures v0.2.17
+  Downloaded data-encoding v2.11.1
+  Downloaded sha1 v0.10.7
+  Downloaded time-core v0.1.9
+  Downloaded rand_chacha v0.9.0
+  Downloaded deranged v0.5.9
+  Downloaded httparse v1.10.1
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded thiserror-impl v2.0.21
+  Downloaded slab v0.4.12
+  Downloaded rcgen v0.13.2
+  Downloaded log v0.4.35
+  Downloaded thiserror v2.0.21
+  Downloaded http v1.6.0
+  Downloaded tokio-tungstenite v0.26.2
+  Downloaded tungstenite v0.26.2
+  Downloaded futures-util v0.3.34
+  Downloaded time v0.3.55
+  Downloaded typenum v1.20.1
+  Downloaded yasna v0.5.2
+  Downloaded version_check v0.9.5
+  Downloaded utf-8 v0.7.6
+  Downloaded zerocopy v0.8.66
+  Downloaded rand v0.9.5
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling cfg-if v1.0.5
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling cc v1.14.0
+   Compiling version_check v0.9.5
+   Compiling syn v3.0.10
+   Compiling generic-array v0.14.7
+   Compiling getrandom v0.2.17
+   Compiling untrusted v0.9.0
+   Compiling zeroize v1.9.2
+   Compiling bytes v1.12.2
+   Compiling ring v0.17.14
+   Compiling rustls-pki-types v1.16.0
+   Compiling zerocopy v0.8.66
+   Compiling serde_core v1.0.230
+   Compiling pin-project-lite v0.2.19
+   Compiling getrandom v0.3.4
+   Compiling typenum v1.20.1
+   Compiling itoa v1.0.19
+   Compiling tokio-macros v2.7.2
+   Compiling socket2 v0.6.7
+   Compiling mio v1.2.6
+   Compiling zmij v1.0.23
+   Compiling rustls v0.23.49
+   Compiling tokio v1.54.2
+   Compiling rustls-webpki v0.103.17
+   Compiling serde v1.0.230
+   Compiling subtle v2.6.1
+   Compiling serde_json v1.0.157
+   Compiling once_cell v1.21.4
+   Compiling rand_core v0.9.5
+   Compiling ppv-lite86 v0.2.21
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling serde_derive v1.0.230
+   Compiling httparse v1.10.1
+   Compiling thiserror v2.0.21
+   Compiling memchr v2.8.4
+   Compiling tokio-rustls v0.26.6
+   Compiling digest v0.10.7
+   Compiling rand_chacha v0.9.0
+   Compiling thiserror-impl v2.0.21
+   Compiling cpufeatures v0.2.17
+   Compiling time-core v0.1.9
+   Compiling powerfmt v0.2.1
+   Compiling num-conv v0.2.2
+   Compiling deranged v0.5.9
+   Compiling sha1 v0.10.7
+   Compiling orbit-link v0.1.0 (/Users/runner/work/orbit/orbit/link)
+   Compiling time v0.3.55
+   Compiling rand v0.9.5
+   Compiling http v1.6.0
+   Compiling utf-8 v0.7.6
+   Compiling data-encoding v2.11.1
+   Compiling log v0.4.35
+   Compiling slab v0.4.12
+   Compiling futures-task v0.3.34
+   Compiling futures-sink v0.3.34
+   Compiling futures-core v0.3.34
+   Compiling futures-util v0.3.34
+   Compiling tungstenite v0.26.2
+   Compiling yasna v0.5.2
+   Compiling orbit-phone v0.1.0 (/Users/runner/work/orbit/orbit/phone)
+   Compiling rcgen v0.13.2
+   Compiling tokio-tungstenite v0.26.2
+   Compiling orbit-ios v0.1.0 (/Users/runner/work/orbit/orbit/ios/core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 24.45s
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/orbit/orbit/ios/Orbit.xcodeproj
+2026-12-17 21:29:24.467 xcodebuild[2676:14225] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+/Users/runner/work/orbit/orbit/ios/App/Alive.swift:79:9: warning: code after 'return' will never be executed
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
+        ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:26:26: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+            work.async { self.run(front) }
+                         ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:6:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
+            ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:35:22: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        work.async { self.session.stopRunning() }
+                     ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:6:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
+            ^
++ mkdir -p shots
+++ python3 -c 'import json,sys; d=json.load(sys.stdin)['\''devices'\'']; print([x['\''udid'\''] for k in sorted(d) if '\''iOS'\'' in k for x in d[k] if '\''iPhone'\'' in x['\''name'\'']][-1])'
+++ xcrun simctl list devices available -j
++ id=7A654C94-4A1D-4F23-8C91-662448C37039
++ sim boot 7A654C94-4A1D-4F23-8C91-662448C37039
++ t 60 xcrun simctl boot 7A654C94-4A1D-4F23-8C91-662448C37039
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl boot 7A654C94-4A1D-4F23-8C91-662448C37039
++ t 240 xcrun simctl bootstatus 7A654C94-4A1D-4F23-8C91-662448C37039
++ local s=240
++ tail -1
++ shift
++ perl -e 'alarm shift; exec @ARGV' 240 xcrun simctl bootstatus 7A654C94-4A1D-4F23-8C91-662448C37039
+ios/try.sh: line 6:  3838 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' "$s" "$@"
+
++ t 180 xcrun simctl install 7A654C94-4A1D-4F23-8C91-662448C37039 ios/simbuild/Build/Products/Debug-iphonesimulator/Orbit.app
++ local s=180
++ shift
++ perl -e 'alarm shift; exec @ARGV' 180 xcrun simctl install 7A654C94-4A1D-4F23-8C91-662448C37039 ios/simbuild/Build/Products/Debug-iphonesimulator/Orbit.app
++ for p in all contacts photos photos-add camera
++ sim privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant all ca.orbit.link
++ t 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant all ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant all ca.orbit.link
++ for p in all contacts photos photos-add camera
++ sim privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant contacts ca.orbit.link
++ t 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant contacts ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant contacts ca.orbit.link
++ for p in all contacts photos photos-add camera
++ sim privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos ca.orbit.link
++ t 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos ca.orbit.link
++ for p in all contacts photos photos-add camera
++ sim privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos-add ca.orbit.link
++ t 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos-add ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant photos-add ca.orbit.link
++ for p in all contacts photos photos-add camera
++ sim privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant camera ca.orbit.link
++ t 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant camera ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl privacy 7A654C94-4A1D-4F23-8C91-662448C37039 grant camera ca.orbit.link
++ sleep 20
++ go ''
++ SIMCTL_CHILD_ORBIT_OPEN=
++ sim launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ t 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
+ios/try.sh: line 6: 11461 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' "$s" "$@"
++ shot 1-pair 12
++ sleep 12
++ sim io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/1-pair.png
++ t 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/1-pair.png
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/1-pair.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 890F01F8-FBED-4C23-B119-628BC5F492F3 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/orbit/orbit/shots/1-pair.png
++ sim io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot --type=jpeg shots/desk.jpg
++ t 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot --type=jpeg shots/desk.jpg
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot --type=jpeg shots/desk.jpg
+Note: No display specified. Defaulting to display: 890F01F8-FBED-4C23-B119-628BC5F492F3 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/orbit/orbit/shots/desk.jpg
++ pc=13594
++ sleep 2
++ target/debug/examples/fakepc shots shots/desk.jpg
+++ cat shots/url
++ go 'orbit://pair?h=127.0.0.1&p=47810&f=ff1718e854f13ed3c23e88c72f7bf5136db3e118d7e487c4cb5eaca691b0d541&c=code'
++ SIMCTL_CHILD_ORBIT_OPEN='orbit://pair?h=127.0.0.1&p=47810&f=ff1718e854f13ed3c23e88c72f7bf5136db3e118d7e487c4cb5eaca691b0d541&c=code'
++ sim launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ t 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
+ca.orbit.link: 15854
++ shot 2-home 18
++ sleep 18
++ sim io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/2-home.png
++ t 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/2-home.png
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/2-home.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 890F01F8-FBED-4C23-B119-628BC5F492F3 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/orbit/orbit/shots/2-home.png
++ go orbit://remote
++ SIMCTL_CHILD_ORBIT_OPEN=orbit://remote
++ sim launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ t 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
+ca.orbit.link: 16661
++ shot 3-remote 12
++ sleep 12
++ sim io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/3-remote.png
++ t 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/3-remote.png
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/3-remote.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 890F01F8-FBED-4C23-B119-628BC5F492F3 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/orbit/orbit/shots/3-remote.png
++ go orbit://files
++ SIMCTL_CHILD_ORBIT_OPEN=orbit://files
++ sim launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ t 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl launch --terminate-running-process 7A654C94-4A1D-4F23-8C91-662448C37039 ca.orbit.link
+ca.orbit.link: 17679
++ shot 4-files 10
++ sleep 10
++ sim io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/4-files.png
++ t 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/4-files.png
++ local s=60
++ shift
++ perl -e 'alarm shift; exec @ARGV' 60 xcrun simctl io 7A654C94-4A1D-4F23-8C91-662448C37039 screenshot shots/4-files.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 890F01F8-FBED-4C23-B119-628BC5F492F3 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/orbit/orbit/shots/4-files.png
++ t 60 xcrun simctl spawn 7A654C94-4A1D-4F23-8C91-662448C37039 log show --last 4m --style compact --predicate 'process == "Orbit" AND (messageType >= 16 OR eventMessage CONTAINS "ORBIT")'
++ tail -60
++ ls /Users/runner/Library/Logs/DiagnosticReports
++ grep -i orbit
++ kill 13594

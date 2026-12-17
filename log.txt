@@ -1,0 +1,48 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-17 21:37:45.169 E  Orbit[15788:caaa] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-17 21:37:46.442 E  Orbit[15788:cac3] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-17 21:37:46.528 E  Orbit[15788:cac3] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-17 21:37:51.288 E  Orbit[15854:cbd1] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-17 21:37:52.102 E  Orbit[15854:cbd1] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x104e4c0c0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-17 21:37:52.736 E  Orbit[15854:cbd1] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1755  ReadPListFile: unable to open stream for LoudnessManager plist
+2026-12-17 21:37:52.736 E  Orbit[15854:cbd1] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1261  GetHardwarePlatformKey: cannot get acoustic ID
+2026-12-17 21:37:52.737 E  Orbit[15854:cbd1] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:37:52.737 E  Orbit[15854:cbd1] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:37:54.124 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:54.895 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:54.936 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:54.967 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:55.042 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:55.049 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:37:56.177 Df Orbit[15854:cbd1] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:53.008 E  Orbit[16661:d74d] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-17 21:38:54.240 E  Orbit[16661:d74d] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x111573600> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-17 21:38:54.496 E  Orbit[16661:d74d] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1755  ReadPListFile: unable to open stream for LoudnessManager plist
+2026-12-17 21:38:54.496 E  Orbit[16661:d74d] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1261  GetHardwarePlatformKey: cannot get acoustic ID
+2026-12-17 21:38:54.496 E  Orbit[16661:d74d] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:38:54.496 E  Orbit[16661:d74d] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:38:55.138 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:55.414 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:55.467 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:55.468 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:55.838 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:55.842 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:38:56.399 Df Orbit[16661:d74d] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:22.213 E  Orbit[17679:e1a4] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-17 21:39:22.437 E  Orbit[17679:e1a4] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x101f4dd80> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-17 21:39:22.648 E  Orbit[17679:e1a4] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1755  ReadPListFile: unable to open stream for LoudnessManager plist
+2026-12-17 21:39:22.648 E  Orbit[17679:e1a4] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1261  GetHardwarePlatformKey: cannot get acoustic ID
+2026-12-17 21:39:22.648 E  Orbit[17679:e1a4] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:39:22.648 E  Orbit[17679:e1a4] [com.apple.coreaudio:AQ]        LoudnessManager.mm:1215  IsHardwareSupported: no plist loaded, returning false
+2026-12-17 21:39:23.085 Df Orbit[17679:e1a4] (Foundation) ORBIT send Ls ok
+2026-12-17 21:39:23.227 E  Orbit[17679:e1a4] [com.apple.UIKit:Assert] _dictationButton not yet initialized when setting up for the large content viewer.
+2026-12-17 21:39:23.233 E  Orbit[17679:e1a4] [com.apple.UIKit:Assert] _dictationButton not yet initialized when setting up for the large content viewer.
+2026-12-17 21:39:23.342 E  Orbit[17679:e1c6] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-17 21:39:23.693 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:23.824 E  Orbit[17679:e1c3] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-17 21:39:23.824 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:23.826 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:23.832 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:23.890 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:23.898 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
+2026-12-17 21:39:25.184 Df Orbit[17679:e1a4] (Foundation) ORBIT send Contacts ok
