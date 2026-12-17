@@ -1,0 +1,799 @@
+Xcode_26.0.1.app
+Xcode_26.0.app
+Xcode_26.1.1.app
+Xcode_26.1.app
+Xcode_26.2.0.app
+Xcode_26.2.app
+Xcode_26.3.0.app
+Xcode_26.3.app
+Xcode_26.4.1.app
+Xcode_26.4.app
+Xcode_26.5.0.app
+Xcode_26.5.app
+Xcode_26.6.0.app
+Xcode_26.6.app
+Xcode.app
+Xcode 26.6
+Build version 17F113
+info: downloading component rust-std
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded quote v1.0.47
+  Downloaded rustls-pki-types v1.16.0
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded subtle v2.6.1
+  Downloaded cfg-if v1.0.5
+  Downloaded rustls-webpki v0.103.17
+  Downloaded tokio-macros v2.7.2
+  Downloaded itoa v1.0.19
+  Downloaded pin-project-lite v0.2.19
+  Downloaded unicode-ident v1.0.27
+  Downloaded untrusted v0.9.0
+  Downloaded getrandom v0.2.17
+  Downloaded serde_derive v1.0.230
+  Downloaded shlex v2.0.1
+  Downloaded socket2 v0.6.7
+  Downloaded tokio-rustls v0.26.6
+  Downloaded zmij v1.0.23
+  Downloaded serde_core v1.0.230
+  Downloaded zeroize v1.9.2
+  Downloaded bytes v1.12.2
+  Downloaded once_cell v1.21.4
+  Downloaded proc-macro2 v1.0.107
+  Downloaded memchr v2.8.4
+  Downloaded mio v1.2.6
+  Downloaded serde v1.0.230
+  Downloaded cc v1.14.0
+  Downloaded serde_json v1.0.157
+  Downloaded syn v3.0.10
+  Downloaded rustls v0.23.49
+  Downloaded libc v0.2.191
+  Downloaded tokio v1.54.2
+  Downloaded ring v0.17.14
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cc v1.14.0
+   Compiling cfg-if v1.0.5
+   Compiling syn v3.0.10
+   Compiling getrandom v0.2.17
+   Compiling untrusted v0.9.0
+   Compiling serde_core v1.0.230
+   Compiling zeroize v1.9.2
+   Compiling ring v0.17.14
+   Compiling rustls-pki-types v1.16.0
+   Compiling zmij v1.0.23
+   Compiling rustls v0.23.49
+   Compiling tokio-macros v2.7.2
+   Compiling socket2 v0.6.7
+   Compiling mio v1.2.6
+   Compiling pin-project-lite v0.2.19
+   Compiling bytes v1.12.2
+   Compiling serde_json v1.0.157
+   Compiling subtle v2.6.1
+   Compiling serde v1.0.230
+   Compiling once_cell v1.21.4
+   Compiling tokio v1.54.2
+   Compiling serde_derive v1.0.230
+   Compiling memchr v2.8.4
+   Compiling itoa v1.0.19
+   Compiling rustls-webpki v0.103.17
+   Compiling tokio-rustls v0.26.6
+   Compiling orbit-link v0.1.0 (/Users/runner/work/orbit/orbit/link)
+   Compiling orbit-phone v0.1.0 (/Users/runner/work/orbit/orbit/phone)
+   Compiling orbit-ios v0.1.0 (/Users/runner/work/orbit/orbit/ios/core)
+    Finished `release` profile [optimized] target(s) in 42.82s
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/orbit/orbit/ios/Orbit.xcodeproj
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project Orbit.xcodeproj -scheme Orbit -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos26.5
+
+2026-12-17 21:29:12.989 xcodebuild[2064:10818] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'Orbit' in project 'Orbit'
+        ➜ Explicit dependency on target 'OrbitShare' in project 'Orbit'
+        ➜ Explicit dependency on target 'OrbitScreen' in project 'Orbit'
+    Target 'OrbitScreen' in project 'Orbit' (no dependencies)
+    Target 'OrbitShare' in project 'Orbit' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 115fec01026bad350bc13041bcb43a6f
+Build description path: /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/XCBuildData/115fec01026bad350bc13041bcb43a6f.xcbuilddata
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/orbit/orbit/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/orbit/orbit/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit-b500baddc7d21c4c818dea9f26c224b5-VFS-iphoneos/all-product-headers.yaml
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit-b500baddc7d21c4c818dea9f26c224b5-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyStaticMetadataFileList (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyMetadataFileList (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-project-headers.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-own-target-headers.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-generated-files.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-all-target-headers.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-all-non-framework-target-headers.hmap (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare_const_extract_protocols.json (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftFileList (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftConstValuesFileList (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.LinkFileList (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-OutputFileMap.json (in target 'OrbitShare' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-OutputFileMap.json
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex (in target 'OrbitShare' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyStaticMetadataFileList (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyMetadataFileList (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-project-headers.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-own-target-headers.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-generated-files.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-all-target-headers.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-all-non-framework-target-headers.hmap (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen_const_extract_protocols.json (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftFileList (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftConstValuesFileList (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.LinkFileList (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-OutputFileMap.json (in target 'OrbitScreen' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-OutputFileMap.json
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex (in target 'OrbitScreen' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyStaticMetadataFileList (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyMetadataFileList (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-project-headers.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-own-target-headers.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-generated-files.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-all-target-headers.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-all-non-framework-target-headers.hmap (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit_const_extract_protocols.json (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftFileList (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftConstValuesFileList (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.LinkFileList (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-OutputFileMap.json (in target 'Orbit' from project 'Orbit')
+    write-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-OutputFileMap.json
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns (in target 'Orbit' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app (in target 'Orbit' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app
+
+ProcessInfoPlistFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/Info.plist /Users/runner/work/orbit/orbit/ios/Share/Info.plist (in target 'OrbitShare' from project 'Orbit')
+
+ProcessInfoPlistFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/Info.plist /Users/runner/work/orbit/orbit/ios/Broadcast/Info.plist (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftDriver OrbitShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitShare' from project 'Orbit')
+
+SwiftDriver OrbitScreen normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftDriver\ Compilation OrbitShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitShare' from project 'Orbit')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-COE6AXEA8J53YYPIJISN18UYW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrcheck-AA60TJ52WERS8VQW0WDQTU7EJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stddef-F2OOPL3ICE0OE5YFP6X9NHUIN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_AvailabilityInternal-8SFLPHFEX7QSFGR1KSW7K80MF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdbool-6SWGLHN5Q4FIRD2ZB1RSX71M8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_float-E7SSDBACBHFTI3PISFZK9TW1M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrauth-3R8YM3CDP1RKYFC96H2Y22F0N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DeveloperToolsSupport-CHKL09LC08F86G8LIN8U4DSJP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation1-2Y4U1X4JTF51PKE1FSRLW4JEE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftShims-1HYXHE8TFPX67UE2UQY0TUV1N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdarg-DH3IU18NO3EYCMUFCYHINRTXY.pcm
+
+SwiftDriver\ Compilation OrbitScreen normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_limits-D6NKY09REU7TKL9V2T02AGBPQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation2-A85Y9FJG22XBX7VO0J25550UX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdint-6YGAAEEBYK8HLIU05NP3PH9R3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_tgmath-U8IP4K9JAZOLCE6628TBD16L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/sys_types-E4XDH3JJIB6VZEXF45VKM3MFD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdatomic-C42J0R613AYJQL9JG20QG9S2A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation3-6PME6CWK1O13DGAE4XTEJ1YES.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_intrinsics-E5HYP06Y4WEF5CNFF6LK4FXOB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_inttypes-CT3CVNSY0F8WJJFH1UKF9LI1N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Darwin-D8HH7ZYN85HP57W5UPLUBP0SA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/simd-BFT3GNFFLO1XWS2ETRSZ787YJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MachO-XNYEDU5AX1SYIKHNK2K8HIIH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ObjectiveC-4LSXEGBDS3FZHRJZLG4E753FJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_object-C538SXZ2YREXTWVCT509VTEII.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_workgroup-EZ0SNNHICQYGVAH87TDCC9CX6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Dispatch-5RMQP8IQAQCQXTYMGY86VCCLV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Spatial-ACTZSC22ON82VPFL7OL65N8QR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/dnssd-XN45T0FGSTJY4NZ3SU7UB711.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreFoundation-EALZBXSFWMBTB8V28XC7NLSOQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/XPC-724W9BBAWJ7Z9RJC8C3AKID4L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os-2O5TERS5JMTT8Y17SGMUN4N5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreGraphics-BE7DGCYX3H03MMGKQXUJ86T4E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudioTypes-4A6HJPQE1BL23I67PVH5PRHM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CFNetwork-EJEMY7N0RH5QNW84ZSVVV0H3A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudio-38WZ4P2ETBE2LK75J9K8T4X49.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Security-6IJF1JID4JNC7U9RRWXB6OAVS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreText-67XR6UGGUZO5G2REI4OCAWW4M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ImageIO-97DXV91E8AKMNR1GMY5X0JRMV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Foundation-6XVF96QT5TM24D3G55W0CQV8G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMIDI-3NCILLCKRQIBADXMGJ10WW9IO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/IOSurface-4OEGUA07QLU7SWCZBX5VPEFOP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UserNotifications-4831L1LCIM7T8HAL4X1FI66F7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Symbols-BBIXK2FUE5IRW9SX49IRS938P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIUtilities-2QZDCBDCTN3HD8ARUR8RBXI9D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OpenGLES-1M0M20SW79WPE7STPS0QK421Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AudioToolbox-9X9D0INGWJ96X7VDUSIGP12WZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Metal-CUN6SFFII34H7OPOUTPBKIDAF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-CIXQ2QPAPLG5O5CWGV0MECQ2B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Network-DKAPXZ75CJNQ7DXGGX1GMIMPK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OSLog-3JEZISK2LR14IFRGJCY5G6CG7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreTransferable-BROED4CKMH8MAL0JY9SU76SM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accessibility-7YHWQV1CSPZ6UGNOAWOKA0EIU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVRouting-CXQ6IUO6CL8Z82HE91MR5DXVI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreVideo-7WYYE624R8Q42YWRK4V7PO0PR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/FileProvider-7YF51805R9LMVBPQTBZ3ZXDTF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DataDetection-8V8HUFV0EYXYBK5OVL7FFEOMB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMedia-DDSI13JG8MUZWV6C2C341CD5N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuartzCore-CVRHGSOZM8QWQVSKVSZBQUK2D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreImage-4LRZOULTOU7YHMV25B3PHDNEP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUICore-EY1FDEOZ3DUB9D2SBH45KSFL0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFAudio-D8LBPN3V9C906GOCZ2SPUA367.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MediaToolbox-71PR60U7HNTX7M2YUKVN3A81R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIKit-BUCDKN5CURB217BT3TGO7K5SE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFoundation-4XIWDE23LE2G76AXJENSLAJCG.pcm
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'OrbitShare' from project 'Orbit')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ReplayKit-AL3HW8ZFRGHXXYSF4MK3A00UW.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'OrbitShare' from project 'Orbit')
+
+SwiftCompile normal arm64 Compiling\ ShareController.swift,\ Store.swift /Users/runner/work/orbit/orbit/ios/Share/ShareController.swift /Users/runner/work/orbit/orbit/ios/Shared/Store.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UserNotifications-4831L1LCIM7T8HAL4X1FI66F7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Foundation-6XVF96QT5TM24D3G55W0CQV8G.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os-2O5TERS5JMTT8Y17SGMUN4N5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CFNetwork-EJEMY7N0RH5QNW84ZSVVV0H3A.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftShims-1HYXHE8TFPX67UE2UQY0TUV1N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrcheck-AA60TJ52WERS8VQW0WDQTU7EJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdatomic-C42J0R613AYJQL9JG20QG9S2A.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_inttypes-CT3CVNSY0F8WJJFH1UKF9LI1N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stddef-F2OOPL3ICE0OE5YFP6X9NHUIN.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-COE6AXEA8J53YYPIJISN18UYW.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIUtilities-2QZDCBDCTN3HD8ARUR8RBXI9D.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdbool-6SWGLHN5Q4FIRD2ZB1RSX71M8.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DataDetection-8V8HUFV0EYXYBK5OVL7FFEOMB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/XPC-724W9BBAWJ7Z9RJC8C3AKID4L.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OSLog-3JEZISK2LR14IFRGJCY5G6CG7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Darwin-D8HH7ZYN85HP57W5UPLUBP0SA.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/FileProvider-7YF51805R9LMVBPQTBZ3ZXDTF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation3-6PME6CWK1O13DGAE4XTEJ1YES.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdint-6YGAAEEBYK8HLIU05NP3PH9R3.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_intrinsics-E5HYP06Y4WEF5CNFF6LK4FXOB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_AvailabilityInternal-8SFLPHFEX7QSFGR1KSW7K80MF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Dispatch-5RMQP8IQAQCQXTYMGY86VCCLV.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Symbols-BBIXK2FUE5IRW9SX49IRS938P.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUICore-EY1FDEOZ3DUB9D2SBH45KSFL0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreGraphics-BE7DGCYX3H03MMGKQXUJ86T4E.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ImageIO-97DXV91E8AKMNR1GMY5X0JRMV.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_workgroup-EZ0SNNHICQYGVAH87TDCC9CX6.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Metal-CUN6SFFII34H7OPOUTPBKIDAF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuartzCore-CVRHGSOZM8QWQVSKVSZBQUK2D.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdarg-DH3IU18NO3EYCMUFCYHINRTXY.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_object-C538SXZ2YREXTWVCT509VTEII.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ObjectiveC-4LSXEGBDS3FZHRJZLG4E753FJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreFoundation-EALZBXSFWMBTB8V28XC7NLSOQ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-CIXQ2QPAPLG5O5CWGV0MECQ2B.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreText-67XR6UGGUZO5G2REI4OCAWW4M.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrauth-3R8YM3CDP1RKYFC96H2Y22F0N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MachO-XNYEDU5AX1SYIKHNK2K8HIIH.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation2-A85Y9FJG22XBX7VO0J25550UX.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/IOSurface-4OEGUA07QLU7SWCZBX5VPEFOP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreTransferable-BROED4CKMH8MAL0JY9SU76SM5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Spatial-ACTZSC22ON82VPFL7OL65N8QR.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OpenGLES-1M0M20SW79WPE7STPS0QK421Q.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/sys_types-E4XDH3JJIB6VZEXF45VKM3MFD.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation1-2Y4U1X4JTF51PKE1FSRLW4JEE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accessibility-7YHWQV1CSPZ6UGNOAWOKA0EIU.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Security-6IJF1JID4JNC7U9RRWXB6OAVS.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreVideo-7WYYE624R8Q42YWRK4V7PO0PR.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/simd-BFT3GNFFLO1XWS2ETRSZ787YJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_tgmath-U8IP4K9JAZOLCE6628TBD16L.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIKit-BUCDKN5CURB217BT3TGO7K5SE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_limits-D6NKY09REU7TKL9V2T02AGBPQ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DeveloperToolsSupport-CHKL09LC08F86G8LIN8U4DSJP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_float-E7SSDBACBHFTI3PISFZK9TW1M.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreImage-4LRZOULTOU7YHMV25B3PHDNEP.pcm /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-dependencies-1.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-primary-Bridging-header.pch (in target 'OrbitShare' from project 'Orbit')
+
+CompileSwift normal arm64 (in target 'OrbitShare' from project 'Orbit')
+    
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftCompile normal arm64 Compiling\ ScreenSender.swift,\ Store.swift /Users/runner/work/orbit/orbit/ios/Broadcast/ScreenSender.swift /Users/runner/work/orbit/orbit/ios/Shared/Store.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation3-6PME6CWK1O13DGAE4XTEJ1YES.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudio-38WZ4P2ETBE2LK75J9K8T4X49.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AudioToolbox-9X9D0INGWJ96X7VDUSIGP12WZ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MediaToolbox-71PR60U7HNTX7M2YUKVN3A81R.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Spatial-ACTZSC22ON82VPFL7OL65N8QR.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DataDetection-8V8HUFV0EYXYBK5OVL7FFEOMB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrauth-3R8YM3CDP1RKYFC96H2Y22F0N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreFoundation-EALZBXSFWMBTB8V28XC7NLSOQ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Darwin-D8HH7ZYN85HP57W5UPLUBP0SA.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/XPC-724W9BBAWJ7Z9RJC8C3AKID4L.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_object-C538SXZ2YREXTWVCT509VTEII.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation2-A85Y9FJG22XBX7VO0J25550UX.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFAudio-D8LBPN3V9C906GOCZ2SPUA367.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_intrinsics-E5HYP06Y4WEF5CNFF6LK4FXOB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIUtilities-2QZDCBDCTN3HD8ARUR8RBXI9D.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/dnssd-XN45T0FGSTJY4NZ3SU7UB711.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUICore-EY1FDEOZ3DUB9D2SBH45KSFL0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ObjectiveC-4LSXEGBDS3FZHRJZLG4E753FJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuartzCore-CVRHGSOZM8QWQVSKVSZBQUK2D.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_limits-D6NKY09REU7TKL9V2T02AGBPQ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Foundation-6XVF96QT5TM24D3G55W0CQV8G.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation1-2Y4U1X4JTF51PKE1FSRLW4JEE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CFNetwork-EJEMY7N0RH5QNW84ZSVVV0H3A.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdbool-6SWGLHN5Q4FIRD2ZB1RSX71M8.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Dispatch-5RMQP8IQAQCQXTYMGY86VCCLV.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_inttypes-CT3CVNSY0F8WJJFH1UKF9LI1N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Security-6IJF1JID4JNC7U9RRWXB6OAVS.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stddef-F2OOPL3ICE0OE5YFP6X9NHUIN.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrcheck-AA60TJ52WERS8VQW0WDQTU7EJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftShims-1HYXHE8TFPX67UE2UQY0TUV1N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-CIXQ2QPAPLG5O5CWGV0MECQ2B.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os-2O5TERS5JMTT8Y17SGMUN4N5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdarg-DH3IU18NO3EYCMUFCYHINRTXY.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/FileProvider-7YF51805R9LMVBPQTBZ3ZXDTF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OSLog-3JEZISK2LR14IFRGJCY5G6CG7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accessibility-7YHWQV1CSPZ6UGNOAWOKA0EIU.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_tgmath-U8IP4K9JAZOLCE6628TBD16L.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-COE6AXEA8J53YYPIJISN18UYW.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreTransferable-BROED4CKMH8MAL0JY9SU76SM5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/simd-BFT3GNFFLO1XWS2ETRSZ787YJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIKit-BUCDKN5CURB217BT3TGO7K5SE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreVideo-7WYYE624R8Q42YWRK4V7PO0PR.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdint-6YGAAEEBYK8HLIU05NP3PH9R3.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MachO-XNYEDU5AX1SYIKHNK2K8HIIH.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ImageIO-97DXV91E8AKMNR1GMY5X0JRMV.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DeveloperToolsSupport-CHKL09LC08F86G8LIN8U4DSJP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_AvailabilityInternal-8SFLPHFEX7QSFGR1KSW7K80MF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OpenGLES-1M0M20SW79WPE7STPS0QK421Q.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreText-67XR6UGGUZO5G2REI4OCAWW4M.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudioTypes-4A6HJPQE1BL23I67PVH5PRHM5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ReplayKit-AL3HW8ZFRGHXXYSF4MK3A00UW.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMedia-DDSI13JG8MUZWV6C2C341CD5N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UserNotifications-4831L1LCIM7T8HAL4X1FI66F7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/sys_types-E4XDH3JJIB6VZEXF45VKM3MFD.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Network-DKAPXZ75CJNQ7DXGGX1GMIMPK.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFoundation-4XIWDE23LE2G76AXJENSLAJCG.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Symbols-BBIXK2FUE5IRW9SX49IRS938P.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreGraphics-BE7DGCYX3H03MMGKQXUJ86T4E.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Metal-CUN6SFFII34H7OPOUTPBKIDAF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_float-E7SSDBACBHFTI3PISFZK9TW1M.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVRouting-CXQ6IUO6CL8Z82HE91MR5DXVI.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/IOSurface-4OEGUA07QLU7SWCZBX5VPEFOP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdatomic-C42J0R613AYJQL9JG20QG9S2A.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_workgroup-EZ0SNNHICQYGVAH87TDCC9CX6.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMIDI-3NCILLCKRQIBADXMGJ10WW9IO.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreImage-4LRZOULTOU7YHMV25B3PHDNEP.pcm /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-dependencies-1.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-primary-Bridging-header.pch (in target 'OrbitScreen' from project 'Orbit')
+
+CompileSwift normal arm64 (in target 'OrbitScreen' from project 'Orbit')
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling ScreenSender.swift, Store.swift (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftDriver\ Compilation\ Requirements OrbitScreen normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitScreen' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.swiftmodule (in target 'OrbitScreen' from project 'Orbit')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/DerivedSources/OrbitScreen-Swift.h /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-Swift.h (in target 'OrbitScreen' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.swiftdoc (in target 'OrbitScreen' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.abi.json (in target 'OrbitScreen' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.swiftsourceinfo (in target 'OrbitScreen' from project 'Orbit')
+
+Ld /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/OrbitScreen normal (in target 'OrbitScreen' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/lib -F/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.swiftmodule @/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen-linker-args.resp -lorbit_ios -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/OrbitScreen
+
+SwiftDriverJobDiscovery normal arm64 Compiling ShareController.swift, Store.swift (in target 'OrbitShare' from project 'Orbit')
+
+SwiftDriver\ Compilation\ Requirements OrbitShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'OrbitShare' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.swiftmodule (in target 'OrbitShare' from project 'Orbit')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/DerivedSources/OrbitShare-Swift.h /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-Swift.h (in target 'OrbitShare' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.swiftdoc (in target 'OrbitShare' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.abi.json (in target 'OrbitShare' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.swiftsourceinfo (in target 'OrbitShare' from project 'Orbit')
+
+Ld /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/OrbitShare normal (in target 'OrbitShare' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/lib -F/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.swiftmodule @/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare-linker-args.resp -lorbit_ios -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/OrbitShare
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/unthinned (in target 'Orbit' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned (in target 'Orbit' from project 'Orbit')
+    /bin/mkdir -p /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets --compile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphoneos --bundle-identifier ca.orbit.link --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets --compile /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 17.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/assetcatalog_output/thinned/Assets.car
+
+
+GenerateDSYMFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex.dSYM /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/OrbitShare (in target 'OrbitShare' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/OrbitShare -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex.dSYM
+
+GenerateDSYMFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex.dSYM /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/OrbitScreen (in target 'OrbitScreen' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/OrbitScreen -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex.dSYM
+
+SwiftDriver Orbit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Orbit' from project 'Orbit')
+
+ExtractAppIntentsMetadata (in target 'OrbitShare' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2KaQ0O/Metal.xctoolchain --module-name OrbitShare --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier ca.orbit.link.share --output /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/OrbitShare --dependency-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare_dependency_info.dat --stringsdata-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftFileList --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/Objects-normal/arm64/OrbitShare.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-17 21:29:53.090 appintentsmetadataprocessor[2896:13586] Starting appintentsmetadataprocessor export
+2026-12-17 21:29:53.158 appintentsmetadataprocessor[2896:13586] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'OrbitShare' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/Info.plist --temp-dir-path /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/ssu --bundle-id ca.orbit.link.share --product-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex --extracted-metadata-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/Metadata.appintents --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitShare.build/OrbitShare.DependencyMetadataFileList --source-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex/Info.plist --archive-ssu-assets
+2026-12-17 21:29:53.313 appintentsnltrainingprocessor[2900:13598] Parsing options for appintentsnltrainingprocessor
+2026-12-17 21:29:53.315 appintentsnltrainingprocessor[2900:13598] Starting AppIntents SSU YAML Generation
+2026-12-17 21:29:53.326 appintentsnltrainingprocessor[2900:13598] No AppShortcuts found - Skipping.
+
+ExtractAppIntentsMetadata (in target 'OrbitScreen' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2KaQ0O/Metal.xctoolchain --module-name OrbitScreen --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier ca.orbit.link.screen --output /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/OrbitScreen --dependency-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen_dependency_info.dat --stringsdata-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftFileList --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/Objects-normal/arm64/OrbitScreen.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-17 21:29:53.387 appintentsmetadataprocessor[2902:13601] Starting appintentsmetadataprocessor export
+2026-12-17 21:29:53.390 appintentsmetadataprocessor[2902:13601] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'OrbitScreen' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/Info.plist --temp-dir-path /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/ssu --bundle-id ca.orbit.link.screen --product-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex --extracted-metadata-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/Metadata.appintents --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/OrbitScreen.build/OrbitScreen.DependencyMetadataFileList --source-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex/Info.plist --archive-ssu-assets
+2026-12-17 21:29:53.437 appintentsnltrainingprocessor[2903:13603] Parsing options for appintentsnltrainingprocessor
+2026-12-17 21:29:53.438 appintentsnltrainingprocessor[2903:13603] Starting AppIntents SSU YAML Generation
+2026-12-17 21:29:53.439 appintentsnltrainingprocessor[2903:13603] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex (in target 'OrbitShare' from project 'Orbit')
+
+Touch /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex (in target 'OrbitShare' from project 'Orbit')
+    /usr/bin/touch -c /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex
+
+RegisterExecutionPolicyException /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex (in target 'OrbitScreen' from project 'Orbit')
+
+Touch /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex (in target 'OrbitScreen' from project 'Orbit')
+    /usr/bin/touch -c /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex
+
+SwiftDriver\ Compilation Orbit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Orbit' from project 'Orbit')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DeveloperToolsSupport-115M9K6T10W44Y3XBC9K1SJ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_float-45QCQ7X8B1MY8ENJ1GX5G686M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdbool-30H3H6G3PCGXC5A7MZ8RY2I15.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrcheck-6Z23S2VHVBQEK7U2MWIWUPISI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdarg-JU43GMG0VHRHTP7D0P5WVD2F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stddef-DBZZ8XV3YZETVRGGOZXYGSWKR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftShims-2207C09UPPX9153F285IFX9K9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-5JBOY9B3M9SCYKWGB3VILVAJC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_AvailabilityInternal-2JXC07WO5L5I9UW5W91M5JSAJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrauth-6JNJ8ZZBIXI09VJO76U7BDNMN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation1-4C105093J3SYTGKNJ342YUN23.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation2-CZ17J8X35QISTDNUF5EEVX9FS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ExtensionFoundation-F477VP3WSETHTWOMKZW15LLI0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_limits-CBYDUABF6ZMJKCNC762UY37OI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/sys_types-7LWLILE3CHWOM6C2IHWQACLHK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_tgmath-63EOHE9A8TBUVKVM66S5SLV7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdint-ATK2PZ001L0D396EOPM7VZQO2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_intrinsics-BTR9SIVAZSEZIH5S1SH490XV9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdatomic-8N375ML0JXRQR5QEC1J52X0B2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation3-BYQF7JT0NXJXV1QBC29TI2C50.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_inttypes-9JFJ48FVEOS29E1XJ9SYEKW1K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/simd-2N5TOOL26WZU7CBB09Y3U57F8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Darwin-993S26P3XP2ADWX8XD1769B9H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Spatial-HX8ISTHEXZ0RJD0OBNRA5S6V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MachO-2GOM9UFURYOJZWALJ8JKI05FE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ObjectiveC-AATDTNM2VR5B47I6SCJDOGZOK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_object-ERKQUAHR1SS8RT2GB0U8RWHUI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_workgroup-A88WOGMAKKOUGZ1QKD7QFXJGG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Dispatch-AXHGWHHTKJQ1LJ9EQRFUEX1R6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreFoundation-3LDLRK0EDZRWDVUFYCLL0GTFB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/XPC-9EDR7ZCZT202YJCZC9PDZULOK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/dnssd-8ZH8OU6HNVT6R8A2LIMOOI1JG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os-AVR2IMJHGQZWPDL5645D1EA64.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CFNetwork-1U8A7HUCS7AI32GHKAPJ7711D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudioTypes-B6XMOYUTXNJQYTISVUAWOXTZB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Security-2H9YAUKGNDLWBXV312LAN3J8P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreGraphics-50DBCYMKSYU7ZOXE3MCNQUDM4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudio-BTL5A9H8HUW7P7MSMU0MDKNJY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Foundation-1VYJ1Q1OAS5WQX5WFA1EC7SO7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreText-9S3XTN524WQNBFMBXGAC50582.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ImageIO-6QY2LQSTIZ2E87YBU3G9REITS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accessibility-1GUWHMPZQ2S7LYAONX70IR2AU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Symbols-1BLZU8WNZED4X1HOC7CWMOQQS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AppIntents-CH63I2Z819FGJCJ17J99U3MM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMIDI-81X9WZ6ZP6GCWUWTYK1EGDP8H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreData-31NP1FK03K5AEHDV7ENR17VFC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UserNotifications-D7B0QPUXE1F4NI2LRGOGZ2TZX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/IOSurface-7UWG7PBT1ZL57BP7CVABZLXHE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OSLog-6CP4FYSINALTMKUGNGU3L74HK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-6JGSW1JBDJVG4J3703K76PRQP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AudioToolbox-CJT4HGYQAMIA8ZX92Y0FHRNT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Network-E84NGJ0I0PF7PLK7RXCH3HMBA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreSpotlight-5TTN881VJA1UB8KKMX9WB7EQ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVRouting-55I57DJSVXU5JIXK5MDUXG708.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIUtilities-5GHDP8327S1HGW1XZPEPB9U7U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/FileProvider-5OKGLYJSXL2EZDD68PI1TAMML.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Metal-26MLOU0ZA4Q4RWEJU344MFCYG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OpenGLES-8A4FH0A4ID9OH7OQHK1DS44T0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/RelevanceKit-ER5O7GT37MADK0S0P67R925OH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreTransferable-BE4L85V4NVZA7CZFYWVEBOSEE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Contacts-3VGJW0QO3EX2KIU3XNC80ISA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_LocationEssentials-3U6NK93AMGZK8BD3GQPJQXDZT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/LocalAuthentication-6H4LSKZXZC1HCYE7MHVO1EVDV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DataDetection-E7F3YGR7X6PO3C2XGBWMYVRFC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreLocation-8FDXXQIDN8OAUDQ1OCV14ZWVP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuickLookThumbnailing-97X7D0659NDLWMEQAGLUVDXT8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreVideo-2B3379XNZWC2WWSUS48269I40.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accelerate-DHG78JX0GQQQH7SX25EW3WPQL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreImage-3XZ4CIOX9A4837THPAZB7MQM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMedia-COVV3A2L4FN86UQ1AW0N3H17N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuartzCore-C3BF5TLG2X8YM7HE4KEBTFOG0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFAudio-4FUZ2COPSWEDKSOAQROO7U7X0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUICore-1KXDZOBA1YM0UESQ6EOHOGYI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreML-CJBJBVLBLBEP4DH0TN8F0QQ4P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MediaToolbox-4W3YDOWI3FWPKJNUTDIUCXXWQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIKit-3JXEWB6BO1GM818ZV7QVP1K7A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Vision-527NZ5MWBI12UISA7NDQ51GEC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFoundation-E0ZIWGNHG6XLWVD43V07KW00U.pcm
+
+LinkAssetCatalog /Users/runner/work/orbit/orbit/ios/App/Assets.xcassets (in target 'Orbit' from project 'Orbit')
+note: Emplaced /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/AppIcon60x60@2x.png (in target 'Orbit' from project 'Orbit')
+note: Emplaced /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Assets.car (in target 'Orbit' from project 'Orbit')
+note: Emplaced /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/AppIcon76x76@2x~ipad.png (in target 'Orbit' from project 'Orbit')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Photos-DPAS3Z8X295MXQKFW6L5ECYMN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUI-E9Y1K61DPY59EUXZ232K75SF8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ExtensionKit-MY8TXIT26BJDRALWIQPBA2EF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ReplayKit-C03XXVLB861CFEXN6MCM5TDXJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/VisionKit-4HZDO8YZY2T27JAW91949YWO4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/PhotosUI-9QUY3IDSUBJI4KW222BRNFKGP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/PDFKit-QEDZJLZL6FG7XKCR3BOCN2Y7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuickLook-A3VIAFZUQRATN11GOK5AG6ID6.pcm
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'Orbit' from project 'Orbit')
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'Orbit' from project 'Orbit')
+
+SwiftCompile normal arm64 Compiling\ Alive.swift,\ Camera.swift,\ Core.swift,\ Intents.swift,\ Phone.swift,\ Photos.swift,\ Remote.swift,\ Store.swift,\ Views.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/orbit/orbit/ios/App/Alive.swift /Users/runner/work/orbit/orbit/ios/App/Camera.swift /Users/runner/work/orbit/orbit/ios/App/Core.swift /Users/runner/work/orbit/orbit/ios/App/Intents.swift /Users/runner/work/orbit/orbit/ios/App/Phone.swift /Users/runner/work/orbit/orbit/ios/App/Photos.swift /Users/runner/work/orbit/orbit/ios/App/Remote.swift /Users/runner/work/orbit/orbit/ios/Shared/Store.swift /Users/runner/work/orbit/orbit/ios/App/Views.swift /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreSpotlight.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreLocation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/VisionKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreML.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ExtensionFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuickLookThumbnailing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Photos.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Vision.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Contacts.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/PDFKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/PhotosUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accelerate.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuickLook.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/LocalAuthentication.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_QuickLook_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ExtensionKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_PhotosUI_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AppIntents.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CryptoKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/LightweightCodeRequirements.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/RelevanceKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/RelevanceKit-ER5O7GT37MADK0S0P67R925OH.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/LocalAuthentication-6H4LSKZXZC1HCYE7MHVO1EVDV.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreImage-3XZ4CIOX9A4837THPAZB7MQM.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdbool-30H3H6G3PCGXC5A7MZ8RY2I15.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreFoundation-3LDLRK0EDZRWDVUFYCLL0GTFB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MediaToolbox-4W3YDOWI3FWPKJNUTDIUCXXWQ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuickLook-A3VIAFZUQRATN11GOK5AG6ID6.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFAudio-4FUZ2COPSWEDKSOAQROO7U7X0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stddef-DBZZ8XV3YZETVRGGOZXYGSWKR.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftShims-2207C09UPPX9153F285IFX9K9.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ObjectiveC-AATDTNM2VR5B47I6SCJDOGZOK.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-5JBOY9B3M9SCYKWGB3VILVAJC.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/PhotosUI-9QUY3IDSUBJI4KW222BRNFKGP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AppIntents-CH63I2Z819FGJCJ17J99U3MM5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudio-BTL5A9H8HUW7P7MSMU0MDKNJY.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/sys_types-7LWLILE3CHWOM6C2IHWQACLHK.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/FileProvider-5OKGLYJSXL2EZDD68PI1TAMML.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation1-4C105093J3SYTGKNJ342YUN23.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMIDI-81X9WZ6ZP6GCWUWTYK1EGDP8H.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_object-ERKQUAHR1SS8RT2GB0U8RWHUI.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Security-2H9YAUKGNDLWBXV312LAN3J8P.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DataDetection-E7F3YGR7X6PO3C2XGBWMYVRFC.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UserNotifications-D7B0QPUXE1F4NI2LRGOGZ2TZX.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdatomic-8N375ML0JXRQR5QEC1J52X0B2.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdarg-JU43GMG0VHRHTP7D0P5WVD2F.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrcheck-6Z23S2VHVBQEK7U2MWIWUPISI.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVRouting-55I57DJSVXU5JIXK5MDUXG708.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreTransferable-BE4L85V4NVZA7CZFYWVEBOSEE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accessibility-1GUWHMPZQ2S7LYAONX70IR2AU.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/VisionKit-4HZDO8YZY2T27JAW91949YWO4.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreMedia-COVV3A2L4FN86UQ1AW0N3H17N.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CFNetwork-1U8A7HUCS7AI32GHKAPJ7711D.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreAudioTypes-B6XMOYUTXNJQYTISVUAWOXTZB.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Spatial-HX8ISTHEXZ0RJD0OBNRA5S6V.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/IOSurface-7UWG7PBT1ZL57BP7CVABZLXHE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Accelerate-DHG78JX0GQQQH7SX25EW3WPQL.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/DeveloperToolsSupport-115M9K6T10W44Y3XBC9K1SJ4.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AudioToolbox-CJT4HGYQAMIA8ZX92Y0FHRNT.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreSpotlight-5TTN881VJA1UB8KKMX9WB7EQ5.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreVideo-2B3379XNZWC2WWSUS48269I40.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ExtensionFoundation-F477VP3WSETHTWOMKZW15LLI0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os_workgroup-A88WOGMAKKOUGZ1QKD7QFXJGG.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreML-CJBJBVLBLBEP4DH0TN8F0QQ4P.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/MachO-2GOM9UFURYOJZWALJ8JKI05FE.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Vision-527NZ5MWBI12UISA7NDQ51GEC.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreLocation-8FDXXQIDN8OAUDQ1OCV14ZWVP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_LocationEssentials-3U6NK93AMGZK8BD3GQPJQXDZT.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/simd-2N5TOOL26WZU7CBB09Y3U57F8.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_stdint-ATK2PZ001L0D396EOPM7VZQO2.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUICore-1KXDZOBA1YM0UESQ6EOHOGYI.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/PDFKit-QEDZJLZL6FG7XKCR3BOCN2Y7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_float-45QCQ7X8B1MY8ENJ1GX5G686M.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/dnssd-8ZH8OU6HNVT6R8A2LIMOOI1JG.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_inttypes-9JFJ48FVEOS29E1XJ9SYEKW1K.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Network-E84NGJ0I0PF7PLK7RXCH3HMBA.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ReplayKit-C03XXVLB861CFEXN6MCM5TDXJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreText-9S3XTN524WQNBFMBXGAC50582.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ImageIO-6QY2LQSTIZ2E87YBU3G9REITS.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIUtilities-5GHDP8327S1HGW1XZPEPB9U7U.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OpenGLES-8A4FH0A4ID9OH7OQHK1DS44T0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-6JGSW1JBDJVG4J3703K76PRQP.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuartzCore-C3BF5TLG2X8YM7HE4KEBTFOG0.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation3-BYQF7JT0NXJXV1QBC29TI2C50.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/SwiftUI-E9Y1K61DPY59EUXZ232K75SF8.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Photos-DPAS3Z8X295MXQKFW6L5ECYMN.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreData-31NP1FK03K5AEHDV7ENR17VFC.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_AvailabilityInternal-2JXC07WO5L5I9UW5W91M5JSAJ.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/XPC-9EDR7ZCZT202YJCZC9PDZULOK.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_intrinsics-BTR9SIVAZSEZIH5S1SH490XV9.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/os-AVR2IMJHGQZWPDL5645D1EA64.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/CoreGraphics-50DBCYMKSYU7ZOXE3MCNQUDM4.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Contacts-3VGJW0QO3EX2KIU3XNC80ISA.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_DarwinFoundation2-CZ17J8X35QISTDNUF5EEVX9FS.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_tgmath-63EOHE9A8TBUVKVM66S5SLV7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ptrauth-6JNJ8ZZBIXI09VJO76U7BDNMN.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Foundation-1VYJ1Q1OAS5WQX5WFA1EC7SO7.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/_Builtin_limits-CBYDUABF6ZMJKCNC762UY37OI.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Metal-26MLOU0ZA4Q4RWEJU344MFCYG.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/QuickLookThumbnailing-97X7D0659NDLWMEQAGLUVDXT8.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Darwin-993S26P3XP2ADWX8XD1769B9H.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/OSLog-6CP4FYSINALTMKUGNGU3L74HK.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/AVFoundation-E0ZIWGNHG6XLWVD43V07KW00U.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/UIKit-3JXEWB6BO1GM818ZV7QVP1K7A.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/ExtensionKit-MY8TXIT26BJDRALWIQPBA2EF.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Symbols-1BLZU8WNZED4X1HOC7CWMOQQS.pcm /Users/runner/work/orbit/orbit/ios/build/ModuleCache.noindex/Dispatch-AXHGWHHTKJQ1LJ9EQRFUEX1R6.pcm /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-dependencies-1.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-primary-Bridging-header.pch (in target 'Orbit' from project 'Orbit')
+
+CompileSwift normal arm64 (in target 'Orbit' from project 'Orbit')
+    
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:26:26: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+            work.async { self.run(front) }
+                         ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:6:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
+            ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:35:22: warning: capture of 'self' with non-Sendable type 'Camera' in a '@Sendable' closure
+        work.async { self.session.stopRunning() }
+                     ^
+/Users/runner/work/orbit/orbit/ios/App/Camera.swift:6:13: note: class 'Camera' does not conform to the 'Sendable' protocol
+final class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
+            ^
+
+SwiftDriverJobDiscovery normal arm64 Compiling Alive.swift, Camera.swift, Core.swift, Intents.swift, Phone.swift, Photos.swift, Remote.swift, Store.swift, Views.swift, GeneratedAssetSymbols.swift (in target 'Orbit' from project 'Orbit')
+
+SwiftDriver\ Compilation\ Requirements Orbit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Orbit' from project 'Orbit')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/DerivedSources/Orbit-Swift.h /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-Swift.h (in target 'Orbit' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.swiftmodule (in target 'Orbit' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.swiftdoc (in target 'Orbit' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.abi.json (in target 'Orbit' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.swiftsourceinfo (in target 'Orbit' from project 'Orbit')
+
+Ld /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Orbit normal (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -L/Users/runner/work/orbit/orbit/ios/lib -F/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.swiftmodule @/Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit-linker-args.resp -lorbit_ios -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Orbit
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitScreen.appex /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitScreen.appex (in target 'Orbit' from project 'Orbit')
+
+Copy /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitShare.appex /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/OrbitShare.appex (in target 'Orbit' from project 'Orbit')
+
+ProcessInfoPlistFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Info.plist /Users/runner/work/orbit/orbit/ios/App/Info.plist (in target 'Orbit' from project 'Orbit')
+
+CopySwiftLibs /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app (in target 'Orbit' from project 'Orbit')
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.2KaQ0O/Metal.xctoolchain --module-name Orbit --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier ca.orbit.link --output /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app --target-triple arm64-apple-ios17.0 --binary-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Orbit --dependency-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit_dependency_info.dat --stringsdata-file /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftFileList --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Objects-normal/arm64/Orbit.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-17 21:30:18.998 appintentsmetadataprocessor[3418:15310] Starting appintentsmetadataprocessor export
+2026-12-17 21:30:19.098 appintentsmetadataprocessor[3418:15310] Writing Metadata.appintents
+2026-12-17 21:30:19.098 appintentsmetadataprocessor[3418:15310] Metadata root: /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Metadata.appintents
+
+ValidateEmbeddedBinary /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitShare.appex (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitShare.appex -info-plist-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Info.plist
+
+ValidateEmbeddedBinary /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitScreen.appex (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/PlugIns/OrbitScreen.appex -info-plist-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Info.plist
+
+GenerateDSYMFile /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app.dSYM /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Orbit (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Orbit -o /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app.dSYM
+
+AppIntentsSSUTraining (in target 'Orbit' from project 'Orbit')
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Info.plist --temp-dir-path /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/ssu --bundle-id ca.orbit.link --product-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app --extracted-metadata-path /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Metadata.appintents --metadata-file-list /Users/runner/work/orbit/orbit/ios/build/Build/Intermediates.noindex/Orbit.build/Release-iphoneos/Orbit.build/Orbit.DependencyMetadataFileList --source-file /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app/Info.plist --archive-ssu-assets
+2026-12-17 21:30:19.593 appintentsnltrainingprocessor[3425:15334] Parsing options for appintentsnltrainingprocessor
+2026-12-17 21:30:19.594 appintentsnltrainingprocessor[3425:15334] Starting AppIntents SSU YAML Generation
+2026-12-17 21:30:19.609 appintentsnltrainingprocessor[3425:15334] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app (in target 'Orbit' from project 'Orbit')
+
+Validate /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app (in target 'Orbit' from project 'Orbit')
+warning: All interface orientations must be supported unless the app requires full screen. (in target 'Orbit' from project 'Orbit')
+
+Touch /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app (in target 'Orbit' from project 'Orbit')
+    /usr/bin/touch -c /Users/runner/work/orbit/orbit/ios/build/Build/Products/Release-iphoneos/Orbit.app
+
+** BUILD SUCCEEDED **
+
