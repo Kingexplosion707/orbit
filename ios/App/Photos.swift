@@ -135,8 +135,12 @@ final class Photos: NSObject, PHPhotoLibraryChangeObserver {
     /// Puts a picture or film from the PC into the library too.
     func add(_ u: URL, if on: Bool) {
         guard on, let t = UTType(filenameExtension: u.pathExtension), t.conforms(to: .image) || t.conforms(to: .movie) else { return }
+        Task {
+        // Asked once for everything, rather than again just for adding.
+        guard await allowed() else { return }
         PHPhotoLibrary.shared().performChanges {
             _ = t.conforms(to: .movie) ? PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: u) : PHAssetChangeRequest.creationRequestForAssetFromImage(atFileURL: u)
         } completionHandler: { _, _ in }
+        }
     }
 }

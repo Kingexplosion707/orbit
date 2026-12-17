@@ -20,6 +20,8 @@ struct OrbitApp: App {
 
     init() {
         UNUserNotificationCenter.current().delegate = Alerts.shared
+        // Not only once in front: a permission question can hold that up.
+        Task { @MainActor in Core.shared.start() }
         #if targetEnvironment(simulator)
         // The test has nobody to tap "Open in Orbit" for it.
         Task { @MainActor in

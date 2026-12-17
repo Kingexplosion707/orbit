@@ -79,6 +79,10 @@ enum Store {
     static func send(_ type: String, _ fields: [String: Any] = [:]) -> Bool {
         var m = fields
         m["t"] = type
-        return orbit_send(json(m))
+        let ok = orbit_send(json(m))
+        #if targetEnvironment(simulator)
+        NSLog("ORBIT send %@ %@", type, ok ? "ok" : "FAILED")
+        #endif
+        return ok
     }
 }
