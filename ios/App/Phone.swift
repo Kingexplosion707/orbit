@@ -97,7 +97,7 @@ final class Phone {
 
     // Contacts
 
-    private static let keys = [CNContactFormatter.descriptorForRequiredKeys(for: .fullName), CNContactPhoneNumbersKey, CNContactEmailAddressesKey, CNContactOrganizationNameKey] as! [CNKeyDescriptor]
+    private nonisolated static let keys = [CNContactFormatter.descriptorForRequiredKeys(for: .fullName), CNContactPhoneNumbersKey, CNContactEmailAddressesKey, CNContactOrganizationNameKey] as! [CNKeyDescriptor]
 
     private func allowed() async -> Bool {
         if CNContactStore.authorizationStatus(for: .contacts) == .notDetermined { return (try? await book.requestAccess(for: .contacts)) ?? false }

@@ -55,7 +55,7 @@ async fn phone(mut s: TlsStream<TcpStream>, dir: PathBuf, pic: PathBuf) {
             }
             Event::Msg(Msg::Photos { items, .. }) => {
                 println!("PHOTOS {} first={:?}", items.len(), items.first());
-                for i in items.first() {
+                if let Some(i) = items.first() {
                     pc.send(&Msg::GetThumb { id: i.id.clone() });
                     pc.send(&Msg::GetPhoto { id: i.id.clone() });
                 }
