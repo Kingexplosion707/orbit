@@ -1,0 +1,18 @@
+[package]
+name = "orbit-ios"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "orbit_ios"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+orbit-phone = { path = "../../phone" }
+serde_json = "1"
+
+[dev-dependencies]
+orbit-link = { path = "../../link" }
+rcgen = { version = "0.13", default-features = false, features = ["ring"] }
+tokio = { version = "1", features = ["rt", "net", "sync", "time", "macros"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }

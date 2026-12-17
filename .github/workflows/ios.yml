@@ -1,0 +1,42 @@
+# Builds the iPhone app. The IPA is unsigned: Sideloadly or AltStore signs it
+# with your own Apple account when it installs it.
+name: iPhone app
+on:
+  push:
+    paths: [ios/**, link/**, phone/**, .github/workflows/ios.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ios
+jobs:
+  ipa:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        run: |
+          set -o pipefail
+          {
+            ls /Applications | grep Xcode; xcodebuild -version
+            rustup target add aarch64-apple-ios
+            IPHONEOS_DEPLOYMENT_TARGET=17.0 cargo build --release -p orbit-ios --target aarch64-apple-ios
+            mkdir -p ios/lib && cp target/aarch64-apple-ios/release/liborbit_ios.a ios/lib/
+            brew install xcodegen >/dev/null 2>&1
+            cd ios && xcodegen
+            xcodebuild -project Orbit.xcodeproj -scheme Orbit -configuration Release -sdk iphoneos \
+              -destination generic/platform=iOS -derivedDataPath build \
+              CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+            app=build/Build/Products/Release-iphoneos/Orbit.app
+            # The entitlements travel inside an ad-hoc signature, so the
+            # sideloading tool knows to ask for the shared app group.
+            for x in "$app"/PlugIns/*.appex "$app"; do codesign -f -s - --entitlements Orbit.entitlements "$x"; done
+            mkdir Payload && cp -R "$app" Payload/ && zip -qry ../Orbit.ipa Payload
+          } 2>&1 | tee build.log
+      - name: Put the result on the build branch
+        if: always()
+        run: |
+          mkdir out && grep -vE '^\s+(cd|export|builtin-)' build.log | tail -n 4000 > out/build.log
+          cp Orbit.ipa out/ 2>/dev/null || true
+          cd out && git init -q -b build && git add . && git -c user.name=ci -c user.email=ci@localhost commit -qm "Build of $GITHUB_SHA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" build

@@ -1,0 +1,60 @@
+[package]
+name = "orbit"
+version = "0.1.0"
+edition = "2021"
+description = "Orbit phone link"
+
+[dependencies]
+orbit-link = { path = "../link" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt", "net", "io-util", "sync", "time", "macros", "fs"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+tokio-util = { version = "0.7", features = ["io"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink"] }
+rcgen = { version = "0.13", default-features = false, features = ["ring"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "ws", "tokio"] }
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio", "service"] }
+jpeg-encoder = { version = "0.6", features = ["simd"] }
+base64 = "0.22"
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+qrcode = { version = "0.14", default-features = false }
+rfd = { version = "0.15", default-features = false }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+windows-future = "0.2"
+
+[dependencies.windows]
+version = "0.61"
+features = [
+  "Data_Xml_Dom",
+  "Devices_Bluetooth",
+  "Devices_Bluetooth_GenericAttributeProfile",
+  "Devices_Bluetooth_Rfcomm",
+  "Devices_Enumeration",
+  "Foundation",
+  "Foundation_Collections",
+  "Networking",
+  "Networking_Sockets",
+  "Storage_Streams",
+  "UI_Notifications",
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_Security",
+  "Win32_System_Com",
+  "Win32_System_DataExchange",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_System_Registry",
+  "Win32_System_Shutdown",
+  "Win32_System_Threading",
+  "Win32_System_WinRT",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_Shell",
+  "Win32_UI_WindowsAndMessaging",
+]
+
+[build-dependencies]
+winresource = "0.1"

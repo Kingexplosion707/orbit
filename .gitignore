@@ -1,0 +1,10 @@
+target/
+.gradle/
+build/
+android/app/src/main/jniLibs/
+*.jks
+local.properties
+ios/lib/
+ios/*.xcodeproj/
+ios/*/Info.plist
+*.ipa

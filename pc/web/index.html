@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#161b26">
+<link rel="apple-touch-icon" href="/icon.png"><link rel="icon" href="/icon.png"><title>Orbit</title>
+<style>
+:root{--bg:#161b26;--card:#202736;--line:#343e52;--ink:#f4efe6;--dim:#a3adc0;--hot:#ff8a4c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);overscroll-behavior:none}
+header{display:flex;align-items:center;gap:10px;padding:14px 18px 10px}h1{font-size:19px;margin:0;flex:1}
+#dot{width:10px;height:10px;border-radius:50%;background:#78839a}#dot.on{background:#6fcf97}
+main{flex:1;min-height:0;position:relative}section{position:absolute;inset:0;overflow:auto;padding:6px 18px 18px;display:none}section.on{display:flex;flex-direction:column;gap:12px}
+nav{display:flex;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border:0;color:var(--dim);padding:14px 4px;font:600 14px system-ui;border-radius:0}nav button.on{color:var(--hot)}
+button,.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px 16px;font:600 15px system-ui;touch-action:manipulation}
+button:active{background:#2c3548}.hot{background:var(--hot);color:#22130a;border-color:var(--hot);text-align:center;display:block}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+textarea,input[type=text]{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:16px system-ui}
+textarea{min-height:130px;resize:vertical}h2{font-size:15px;margin:8px 0 0;color:var(--dim);font-weight:600}
+.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}
+a.file{display:flex;justify-content:space-between;gap:12px;color:var(--ink);text-decoration:none;background:var(--card);border-radius:12px;padding:14px}a.file span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dim{color:var(--dim);font-size:14px;margin:0}
+#pad{flex:1;min-height:180px;background:var(--card);border:1px solid var(--line);border-radius:18px;touch-action:none;display:grid;place-items:center;color:var(--dim);text-align:center;font-size:14px;user-select:none;-webkit-user-select:none}
+#view{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#0c0f16;border-radius:12px;overflow:hidden;touch-action:none}#view canvas{max-width:100%;max-height:100%}
+#screen.full{position:fixed;inset:0;z-index:5;padding:0;background:#000}#screen.full .bar{display:none}#screen.full #view{border-radius:0}
+progress{width:100%;height:6px;accent-color:var(--hot)}#say{position:fixed;left:18px;right:18px;bottom:90px;background:var(--ink);color:#161b26;padding:12px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}#say.on{opacity:1}
+#join{position:fixed;inset:0;background:var(--bg);z-index:10;padding:15vh 26px;display:none;flex-direction:column;gap:14px}
+</style></head><body>
+<header><h1 id="pc">Orbit</h1><span id="state" class="dim">Connecting</span><i id="dot"></i></header>
+<main>
+<section id="files" class="on">
+ <label class="btn hot" tabindex="0">Send photos or files<input id="pick" type="file" multiple hidden></label>
+ <div id="up" hidden><p class="dim" id="upn"></p><progress id="upp" max="1" value="0"></progress></div>
+ <h2>From your PC</h2><div id="list" style="display:grid;gap:8px"></div>
+</section>
+<section id="clip">
+ <textarea id="text" placeholder="Paste or type text" aria-label="Text to share"></textarea>
+ <div class="row"><button class="hot" id="push">Copy to PC</button><button id="copy">Copy to phone</button></div>
+ <p class="dim">Text you copy on the PC shows up here.</p>
+</section>
+<section id="remote">
+ <div id="pad">Drag to move. Tap to click.<br>Two fingers scroll, two-finger tap right-clicks.<br>Tap, then hold and drag, to drag.</div>
+ <div class="row"><input type="text" id="keys" placeholder="Type on the PC" autocapitalize="off" autocorrect="off" autocomplete="off" aria-label="Type on the PC"><button data-k="enter" style="flex:0 0 84px">Enter</button></div>
+ <div class="row"><button data-k="prev">Prev</button><button data-k="play">Play</button><button data-k="next">Next</button></div>
+ <div class="row"><button data-k="voldown">Vol &minus;</button><button data-k="volup">Vol +</button><button data-k="esc">Esc</button><button data-k="win">Win</button><button data-k="lock">Lock</button></div>
+</section>
+<section id="screen">
+ <div id="view"><canvas id="c" width="16" height="9"></canvas></div>
+ <div class="row bar"><button id="mon">Monitor 1</button><button id="touch">Touch: on</button><button id="full">Full screen</button></div>
+</section>
+</main>
+<nav><button data-t="files" class="on">Files</button><button data-t="clip">Clipboard</button><button data-t="remote">Remote</button><button data-t="screen">Screen</button></nav>
+<div id="say" role="status"></div>
+<div id="join"><h1>Pair with your PC</h1><p id="jm">In Orbit on your PC, choose Add a phone and scan the browser code.</p><input type="text" id="jn" aria-label="Name for this phone"><button class="hot" id="jb">Pair this phone</button></div>
+<script>
+const $=i=>document.getElementById(i);let ws,tab='files',mons=1,mon=0,touch=true,sayT;
+const say=t=>{$('say').textContent=t;$('say').classList.add('on');clearTimeout(sayT);sayT=setTimeout(()=>$('say').classList.remove('on'),2600)};
+const tx=o=>ws&&ws.readyState===1&&ws.send(JSON.stringify(o));
+const kb=n=>n>1e9?(n/1e9).toFixed(1)+' GB':n>1e6?(n/1e6).toFixed(1)+' MB':Math.ceil(n/1e3)+' KB';
+async function boot(){
+ const code=location.hash.slice(1);
+ if(code){$('jn').value=/iPad/.test(navigator.userAgent)?'iPad':/iPhone/.test(navigator.userAgent)?'iPhone browser':'Phone browser';$('join').style.display='flex';$('jm').textContent='Give this phone a name.';return}
+ let r;try{r=await fetch('/api/me')}catch{return setTimeout(boot,3000)}
+ if(r.status===401){$('join').style.display='flex';$('jn').hidden=$('jb').hidden=true;return}
+ const m=await r.json();$('pc').textContent=m.pc;open_()}
+$('jb').onclick=async()=>{const r=await fetch('/api/pair',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:location.hash.slice(1),name:$('jn').value||'Phone'})});
+ if(r.ok){history.replaceState(0,'','/');$('join').style.display='none';$('jn').hidden=$('jb').hidden=false;boot()}else $('jm').textContent='That code has expired. Choose Add a phone on the PC again and rescan.'};
+function open_(){ws=new WebSocket('wss://'+location.host+'/api/ws');ws.binaryType='blob';
+ ws.onopen=()=>{$('dot').className='on';$('state').textContent='Connected';files();view()};
+ ws.onclose=()=>{$('dot').className='';$('state').textContent='Reconnecting';setTimeout(boot,2500)};
+ ws.onmessage=async e=>{if(typeof e.data!=='string'){const b=await createImageBitmap(e.data),c=$('c');if(c.width!==b.width||c.height!==b.height){c.width=b.width;c.height=b.height}c.getContext('2d').drawImage(b,0,0);b.close();tx({m:'ack'});return}
+  const d=JSON.parse(e.data);if(d.clip!=null){$('text').value=d.clip;if(tab!=='clip')say('New text from your PC')}if(d.files){files();say('New file from your PC')}if(d.monitors)mons=d.monitors;if(d.denied)say('Remote control is off for this phone. Turn it on in Orbit on the PC.')}}
+async function files(){const r=await fetch('/api/files');if(!r.ok)return;const l=await r.json(),box=$('list');box.textContent='';
+ if(!l.length){const p=document.createElement('p');p.className='dim';p.textContent='Nothing shared yet. Drop files on this phone in Orbit on the PC.';box.append(p)}
+ for(const f of l){const a=document.createElement('a');a.className='file';a.href='/api/files/'+f.id;a.download=f.name;const n=document.createElement('span'),s=document.createElement('span');n.textContent=f.name;s.textContent=kb(f.size);s.className='dim';a.append(n,s);box.append(a)}}
+$('pick').onchange=async e=>{const all=[...e.target.files];$('up').hidden=false;let ok=0;for(const f of all){$('upn').textContent=f.name;ok+=await new Promise(done=>{const x=new XMLHttpRequest;x.open('POST','/api/upload?name='+encodeURIComponent(f.name));x.upload.onprogress=p=>$('upp').value=p.loaded/p.total;x.onloadend=()=>done(x.status===204?1:0);x.send(f)})}
+ $('up').hidden=true;e.target.value='';say(ok===all.length?(ok===1?'Sent to your PC':ok+' files sent to your PC'):(all.length-ok)+' did not send. Try again.')};
+$('push').onclick=async()=>{const r=await fetch('/api/clip',{method:'POST',body:$('text').value});say(r.ok?'Copied on the PC':'Could not copy')};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('text').value);say('Copied')}catch{$('text').select();say('Press Copy in the menu')}};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===tab));view()});
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>tx({m:'key',k:b.dataset.k}));
+$('keys').addEventListener('beforeinput',e=>{if(e.inputType==='deleteContentBackward'&&!$('keys').value)tx({m:'key',k:'back'})});
+let was='';$('keys').oninput=()=>{const v=$('keys').value;let i=0;while(i<was.length&&i<v.length&&was[i]===v[i])i++;for(let n=[...was.slice(i)].length;n--;)tx({m:'key',k:'back'});if(v.length>i)tx({m:'text',s:v.slice(i)});was=v};
+$('keys').onkeydown=e=>{if(e.key==='Enter'){tx({m:'key',k:'enter'});$('keys').value=was=''}};
+// Touchpad
+{const p=$('pad'),pts=new Map;let moved,t0,most=0,lastTap=0,drag=false,ax=0,ay=0,wy=0;
+ p.onpointerdown=e=>{p.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);most=Math.max(most,pts.size);if(pts.size===1){moved=0;t0=Date.now();most=1;if(t0-lastTap<280){drag=true;tx({m:'btn',r:false,d:true})}}};
+ p.onpointermove=e=>{const o=pts.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];pts.set(e.pointerId,[e.clientX,e.clientY]);moved+=Math.abs(dx)+Math.abs(dy);
+  if(pts.size>1){wy+=dy*3;if(Math.abs(wy)>=10){tx({m:'wheel',y:wy});wy=0}return}
+  const k=1.3+Math.min(2.2,Math.hypot(dx,dy)/9);ax+=dx*k;ay+=dy*k;const x=Math.trunc(ax),y=Math.trunc(ay);if(x||y){ax-=x;ay-=y;tx({m:'move',x,y})}};
+ const up=e=>{if(!pts.delete(e.pointerId)||pts.size)return;if(drag){drag=false;tx({m:'btn',r:false,d:false});if(moved<8)lastTap=0;return}
+  if(moved<10&&Date.now()-t0<260){const r=most>1;tx({m:'btn',r,d:true});tx({m:'btn',r,d:false});lastTap=r?0:Date.now()}most=0};p.onpointerup=p.onpointercancel=up}
+// Screen
+function view(){const on=tab==='screen'&&!document.hidden;tx({m:'view',on,mon,w:Math.round(Math.max(innerWidth,innerHeight)*Math.min(devicePixelRatio,2))});$('mon').textContent='Monitor '+(mon+1)}
+document.addEventListener('visibilitychange',view);
+$('mon').onclick=()=>{mon=(mon+1)%mons;view()};$('touch').onclick=()=>{touch=!touch;$('touch').textContent='Touch: '+(touch?'on':'off')};
+$('full').onclick=()=>{$('screen').classList.add('full');say('Tap with three fingers to leave')};
+$('screen').addEventListener('touchstart',e=>{if(e.touches.length>2)$('screen').classList.remove('full')},{passive:true});
+{const c=$('c');let down=false,hold;const at=e=>{const r=c.getBoundingClientRect();tx({m:'to',x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height})};
+ c.onpointerdown=e=>{if(!touch||!e.isPrimary)return;c.setPointerCapture(e.pointerId);at(e);const s=[e.clientX,e.clientY];down=false;hold=setTimeout(()=>{hold=0;tx({m:'btn',r:true,d:true});tx({m:'btn',r:true,d:false})},600);c._s=s};
+ c.onpointermove=e=>{if(!touch||!e.isPrimary||!c._s)return;if(hold&&Math.hypot(e.clientX-c._s[0],e.clientY-c._s[1])>10){clearTimeout(hold);hold=0;down=true;tx({m:'btn',r:false,d:true})}if(down)at(e)};
+ c.onpointerup=c.onpointercancel=e=>{if(!c._s||!e.isPrimary)return;c._s=0;if(down){tx({m:'btn',r:false,d:false});down=false}else if(hold){clearTimeout(hold);hold=0;tx({m:'btn',r:false,d:true});tx({m:'btn',r:false,d:false})}}}
+boot();
+</script></body></html>

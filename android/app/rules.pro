@@ -1,0 +1,3 @@
+-keep class ca.orbit.link.Native { *; }
+-keep interface ca.orbit.link.Sink { *; }
+-keepclassmembers class * implements ca.orbit.link.Sink { void event(java.lang.String); }
