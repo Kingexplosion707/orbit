@@ -73,7 +73,9 @@ final class Alerts: NSObject, UNUserNotificationCenterDelegate {
     static let shared = Alerts()
 
     static func ask() {
-        UNUserNotificationCenter.current().delegate = shared
+        #if targetEnvironment(simulator)
+        return
+        #endif
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
     }
 

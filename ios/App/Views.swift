@@ -4,6 +4,7 @@ import QuickLook
 import ReplayKit
 import SwiftUI
 import UniformTypeIdentifiers
+import UserNotifications
 import VisionKit
 
 enum Look {
@@ -17,7 +18,18 @@ struct OrbitApp: App {
     @ObservedObject private var core = Core.shared
     @ObservedObject private var camera = Camera.shared
 
-    init() { Alerts.ask() }
+    init() {
+        UNUserNotificationCenter.current().delegate = Alerts.shared
+        #if targetEnvironment(simulator)
+        // The test has nobody to tap "Open in Orbit" for it.
+        Task { @MainActor in
+            for s in (ProcessInfo.processInfo.environment["ORBIT_OPEN"] ?? "").split(separator: " ") {
+                if let u = URL(string: String(s)) { Phone.shared.open(u) }
+                try? await Task.sleep(for: .seconds(12))
+            }
+        }
+        #endif
+    }
 
     var body: some Scene {
         WindowGroup {

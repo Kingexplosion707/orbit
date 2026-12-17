@@ -83,6 +83,7 @@ final class Core: ObservableObject {
             Store.connected(e)
             (connected, paired, status, pc) = (true, true, "Connected", Store.pairing?.pc ?? "")
             Phone.shared.hello()
+            Alerts.ask()
         case "down":
             connected = false
             transfer = nil
